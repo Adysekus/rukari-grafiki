@@ -1,0 +1,1 @@
+# Grafiki do reklamy serwera
